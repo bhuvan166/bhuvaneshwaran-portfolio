@@ -264,7 +264,7 @@ window.addEventListener('scroll', () => {
 const style = document.createElement('style');
 style.textContent = `
     .nav-link.active {
-        color: #000000 !important;
+        color: #ffffff !important;
     }
     
     .nav-link.active::after {
